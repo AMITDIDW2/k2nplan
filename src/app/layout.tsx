@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import AppShell from "@/components/AppShell";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -17,7 +16,7 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   title: "K2N Plan",
-  description: "Next.js 14 app with sidebar and top navigation",
+  description: "Infrastructure Planning & Task Management",
 };
 
 export default function RootLayout({
@@ -30,7 +29,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
       >
-        <AppShell>{children}</AppShell>
+        {children}
       </body>
     </html>
   );
